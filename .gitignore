@@ -1,0 +1,10 @@
+tmc
+
+mooc-data-analysis-with-python-2024-2025/**
+!mooc-data-analysis-with-python-2024-2025/part*/
+!mooc-data-analysis-with-python-2024-2025/part*/src/
+!mooc-data-analysis-with-python-2024-2025/part*/src/*.py
+mooc-data-analysis-with-python-2024-2025/part*/test/
+mooc-data-analysis-with-python-2024-2025/part*/test/**
+mooc-data-analysis-with-python-2024-2025/part*/tmc/
+mooc-data-analysis-with-python-2024-2025/part*/tmc/**
