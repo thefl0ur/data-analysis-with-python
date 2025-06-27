@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+
+import pandas as pd
+
+def top_bands():
+    top = pd.read_csv("src/UK-top40-1964-1-2.tsv", delimiter="\t")
+    bands = pd.read_csv("src/bands.tsv", delimiter="\t")
+    bands["Band"] = bands["Band"].str.upper()
+
+    return pd.merge(top, bands, left_on=["Artist"], right_on=["Band"])
+
+def main():
+    print(top_bands().head())
+
+if __name__ == "__main__":
+    main()
