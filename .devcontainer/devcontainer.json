@@ -18,10 +18,12 @@
         "vscode": {
             "extensions":[
                 "ms-python.python",
-                "ms-python.vscode-pylance"
+                "ms-python.vscode-pylance",
+				"ms-toolsai.jupyter"
             ],
             "settings": {
-                "python.defaultInterpreterPath": "/opt/conda/bin/python3"
+                "python.defaultInterpreterPath": "/opt/conda/bin/python3",
+				"python.languageServer": "Pylance"
             }
         }
     }
